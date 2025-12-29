@@ -1,0 +1,64 @@
+body {
+    font-family: Arial,  sans-serif; /* Семейство шрифтов */
+    font-size: 16px; /* Размер основного шрифта в <p></p>  */
+    background-color: #f0f0f0b0; /* Цвет фона веб-страницы */
+    color: #333333; /* Цвет основного текста */ 
+}
+h1 {
+    color: royalblue; /* Цвет заголовка */
+    font-size: 24px; /* Размер шрифта в пунктах */
+    font-family: Georgia, serif; /* Семейство шрифтов */
+    
+}
+h2 {
+    color: green; /* Цвет подзаголовка */
+    font-size: 18px; /* Размер шрифта в подзаголовках */
+    font-family: Verdana, sans-serif; /* Семейство шрифтов */
+}
+div {
+    margin-left: 100px;
+    margin-right: 200px;
+    background-color: #ebebeb;
+
+}
+main {
+    background-image: url(https://static.vecteezy.com/system/resources/previews/000/512/202/large_2x/abstract-mosaic-tile-pattern-oriental-geometric-circular-ornament-vector.jpg)
+}
+.img2 {
+    max-width: 1200px;
+
+}
+@keyframes color-change {
+    0% { color: royalblue; }
+    25% { color : #1F305E; }
+    50% { color : black; }
+    75% { color : #1F305E; }
+    100% { color: royalblue; }
+}
+h1:hover {
+    animation: color-change 3s infinite;
+}
+h2:hover {
+    animation: color-change2 3s infinite;
+}
+@keyframes color-change2 {
+    0% { color : green; }
+    25% { color : darkgreen; }
+    50% { color : black; }
+    75% { color : darkgreen; }
+    100% { color : green; }
+}
+.img3:hover {
+    animation: size-change 6s infinite;
+}
+@keyframes size-change {
+    0% { width : 1000px; }
+    12% { width : 825px; }
+    25% { width : 750px; }
+    37% { width : 625px; }
+    50% { width : 500px; }
+    62% { width : 625px; }
+    75% { width : 750px; }
+    87% { width : 825px; }
+    100% { width : 1000px; }
+}
